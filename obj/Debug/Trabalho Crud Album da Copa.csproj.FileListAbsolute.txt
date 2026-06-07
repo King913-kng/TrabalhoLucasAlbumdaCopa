@@ -1,0 +1,19 @@
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.csproj.AssemblyReference.cache
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\bin\Debug\Trabalho Crud Album da Copa.exe.config
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\bin\Debug\Trabalho Crud Album da Copa.exe.manifest
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\bin\Debug\Trabalho Crud Album da Copa.application
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\bin\Debug\Trabalho Crud Album da Copa.exe
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\bin\Debug\Trabalho Crud Album da Copa.pdb
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho_Crud_Album_da_Copa.ALBUMDACOPA2026.resources
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho_Crud_Album_da_Copa.frmCadCliente.resources
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho_Crud_Album_da_Copa.Configurações.resources
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho_Crud_Album_da_Copa.FrmMovimentacao.resources
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho_Crud_Album_da_Copa.FrmSelCliente.resources
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho_Crud_Album_da_Copa.Properties.Resources.resources
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.csproj.GenerateResource.cache
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.csproj.CoreCompileInputs.cache
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.TrustInfo.xml
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.exe.manifest
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.application
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.exe
+C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\obj\Debug\Trabalho Crud Album da Copa.pdb

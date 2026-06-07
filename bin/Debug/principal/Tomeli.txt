@@ -1,0 +1,1 @@
+Tomeli|Comum|Brasil|Jogador|True|True|C:\Users\RUAN\source\repos\Trabalho Crud Album da Copa\bin\Debug\principal\Tomeli.png
